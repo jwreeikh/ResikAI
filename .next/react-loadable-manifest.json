@@ -1,0 +1,32 @@
+{
+  "..\\node_modules\\framer-motion\\dist\\es\\render\\components\\motion-async\\loaders.mjs -> ../../../motion/features/drag-measure.mjs": {
+    "id": "..\\node_modules\\framer-motion\\dist\\es\\render\\components\\motion-async\\loaders.mjs -> ../../../motion/features/drag-measure.mjs",
+    "files": [
+      "static/chunks/_app-pages-browser_node_modules_framer-motion_dist_es_motion_features_drag-measure_mjs.js"
+    ]
+  },
+  "..\\node_modules\\framer-motion\\dist\\es\\render\\components\\motion-async\\loaders.mjs -> ../../../motion/features/layout-fetched.mjs": {
+    "id": "..\\node_modules\\framer-motion\\dist\\es\\render\\components\\motion-async\\loaders.mjs -> ../../../motion/features/layout-fetched.mjs",
+    "files": [
+      "static/chunks/_app-pages-browser_node_modules_framer-motion_dist_es_motion_features_layout-fetched_mjs.js"
+    ]
+  },
+  "..\\node_modules\\next\\dist\\client\\dev\\hot-reloader\\app\\use-websocket.js -> @vercel/turbopack-ecmascript-runtime/browser/dev/hmr-client/hmr-client.ts": {
+    "id": "..\\node_modules\\next\\dist\\client\\dev\\hot-reloader\\app\\use-websocket.js -> @vercel/turbopack-ecmascript-runtime/browser/dev/hmr-client/hmr-client.ts",
+    "files": [
+      "static/chunks/_app-pages-browser_node_modules_next_dist_client_dev_noop-turbopack-hmr_js.js"
+    ]
+  },
+  "..\\node_modules\\next\\dist\\client\\index.js -> ../pages/_app": {
+    "id": "..\\node_modules\\next\\dist\\client\\index.js -> ../pages/_app",
+    "files": [
+      "static/chunks/_pages-dir-browser_node_modules_next_dist_pages__app_js.js"
+    ]
+  },
+  "..\\node_modules\\next\\dist\\client\\index.js -> ../pages/_error": {
+    "id": "..\\node_modules\\next\\dist\\client\\index.js -> ../pages/_error",
+    "files": [
+      "static/chunks/_pages-dir-browser_node_modules_next_dist_pages__error_js.js"
+    ]
+  }
+}

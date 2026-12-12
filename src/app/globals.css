@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  /* Image 2 ("Monsters University" / Creative Forge) Color Palette */
+  --color-brand-purple: #5e2bff;
+  --color-brand-purple-dark: #4718cc;
+  --color-brand-lime: #a7ed0c;
+  --color-brand-lime-dark: #8fd100;
+  --color-brand-lavender: #efe8ff;
+  --color-surface-canvas: #f3f2f8;
+  --color-surface-outer: #e9e7f3;
+  --color-ink: #1a1530;
+  --color-ink-muted: #6e6885;
+}
+
+:root {
+  --background: #f3f2f8;
+  --foreground: #1a1530;
+  --primary: #5e2bff;
+  --primary-dark: #4718cc;
+  --accent-lime: #a7ed0c;
+  --primary-light: #efe8ff;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Custom scrollbar in Image 2 purple */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(94, 43, 255, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(94, 43, 255, 0.5);
+}

@@ -1,0 +1,88 @@
+{
+  "users": [
+    {
+      "id": "user-admin-1",
+      "name": "Admin ResikAI",
+      "email": "admin@resikai.id",
+      "passwordHash": "33657e9785fba4255df91fb3747ed15c:7f67b065d12c01a26d2d840cd3a99282c9ade07af055eaded6ee356300c8d114e53c2aa7324ab4fccd35243fe502874ffe39a0d6df4ca2accba52631243362ce",
+      "role": "admin",
+      "city": "Kota Anda",
+      "createdAt": "2026-12-12T12:35:19.419Z"
+    },
+    {
+      "id": "user-demo-1",
+      "name": "Warga Demo",
+      "email": "warga@resikai.id",
+      "passwordHash": "606019076ccfb93103636e8249a9e5e6:be432f13552793d1af173286f7f2732df3db0699b012b2fe14b241dca6d68546c6ff725d55663f290757966fbb46caa7733c5704ee12e20a3b1ae12eab709a04",
+      "role": "user",
+      "city": "Kota Anda",
+      "createdAt": "2026-12-12T12:35:19.419Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "4695d89f818fc15785313675495ad0945119422113e9fa06b89b613f4a1bf5c2",
+      "userId": "user-demo-1",
+      "expiresAt": "2026-12-19T13:48:15.461Z"
+    }
+  ],
+  "scanHistories": [],
+  "dropoffLocations": [
+    {
+      "id": "loc-1",
+      "name": "Bank Sampah Induk Hijau Lestari",
+      "locationType": "Bank Sampah",
+      "acceptedCategories": [
+        "Anorganik",
+        "Organik"
+      ],
+      "address": "Jl. Merdeka Raya No. 45, Kec. Sukamaju",
+      "city": "Kota Anda",
+      "mapsUrl": "https://www.google.com/maps/search/Bank+Sampah+terdekat",
+      "operatingHours": "Senin–Sabtu, 08.00–16.00 WIB",
+      "phone": "0812-3456-7890"
+    },
+    {
+      "id": "loc-2",
+      "name": "TPS3R Mandiri Sejahtera",
+      "locationType": "TPS3R",
+      "acceptedCategories": [
+        "Organik",
+        "Anorganik",
+        "Residu"
+      ],
+      "address": "Jl. Raya Lingkungan Asri No. 12",
+      "city": "Kota Anda",
+      "mapsUrl": "https://www.google.com/maps/search/TPS3R+terdekat",
+      "operatingHours": "Setiap Hari, 07.00–17.00 WIB",
+      "phone": "0813-9876-5432"
+    },
+    {
+      "id": "loc-3",
+      "name": "Dropbox Limbah B3 & Elektronik DLH",
+      "locationType": "Dropbox B3",
+      "acceptedCategories": [
+        "B3"
+      ],
+      "address": "Area Kantor Dinas Lingkungan Hidup / Pusat Kota",
+      "city": "Kota Anda",
+      "mapsUrl": "https://www.google.com/maps/search/Dropbox+limbah+B3+elektronik+terdekat",
+      "operatingHours": "Senin–Jumat, 08.00–15.00 WIB",
+      "phone": "0811-2233-4455"
+    },
+    {
+      "id": "loc-4",
+      "name": "Pengepul Minyak Jelantah & Limbah Khusus",
+      "locationType": "Pengepul Khusus",
+      "acceptedCategories": [
+        "B3",
+        "Residu"
+      ],
+      "address": "Jl. Koperasi Warga No. 8 (Layanan Jemput Tersedia)",
+      "city": "Kota Anda",
+      "mapsUrl": "https://www.google.com/maps/search/pengepul+minyak+jelantah+terdekat",
+      "operatingHours": "Senin–Sabtu, 09.00–17.00 WIB",
+      "phone": "0857-1122-3344"
+    }
+  ]
+}
