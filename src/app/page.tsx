@@ -43,7 +43,7 @@ const WASTE_CARDS = [
     tag: "Bisa Diolah",
     subtitle: "Sisa makanan, daun, kulit buah",
     actionText: "Kompos / Biopori",
-    bgImage: "/images/waste/organik.png",
+    bgImage: "/images/waste/organik.jpg",
     fallbackGradient: "from-[#B7F726] via-[#A7ED0C] to-[#8AD400]",
     pillBg: "bg-[#5E2BFF] text-white",
     iconBg: "bg-[#5E2BFF] text-white",
@@ -56,7 +56,7 @@ const WASTE_CARDS = [
     tag: "Bisa Diolah",
     subtitle: "Botol PET, kardus, kaca, kaleng",
     actionText: "Bank Sampah",
-    bgImage: "/images/waste/anorganik.png",
+    bgImage: "/images/waste/anorganik.jpg",
     fallbackGradient: "from-[#7E57FF] via-[#6738FF] to-[#5E2BFF]",
     pillBg: "bg-[#A7ED0C] text-[#1A1530]",
     iconBg: "bg-[#5E2BFF] text-white",
@@ -69,7 +69,7 @@ const WASTE_CARDS = [
     tag: "Perlu Khusus",
     subtitle: "Popok bekas, pembalut, styrofoam",
     actionText: "TPS3R Resmi",
-    bgImage: "/images/waste/residu.png",
+    bgImage: "/images/waste/residu.jpg",
     fallbackGradient: "from-[#C8B5FF] via-[#9C7BFF] to-[#7445FF]",
     pillBg: "bg-[#A7ED0C] text-[#1A1530]",
     iconBg: "bg-[#5E2BFF] text-white",
@@ -82,7 +82,7 @@ const WASTE_CARDS = [
     tag: "Perlu Khusus",
     subtitle: "Baterai, minyak jelantah, obat",
     actionText: "Dropbox B3",
-    bgImage: "/images/waste/b3.png",
+    bgImage: "/images/waste/b3.jpg",
     fallbackGradient: "from-[#D9FA78] via-[#B4F22B] to-[#98DF0A]",
     pillBg: "bg-[#5E2BFF] text-white",
     iconBg: "bg-[#5E2BFF] text-white",
@@ -481,7 +481,7 @@ export default function HomePage() {
                 <MotionCard
                   key={card.name}
                   delay={idx * 0.07}
-                  className="group relative rounded-[26px] overflow-hidden h-[248px] flex flex-col justify-end p-3 shadow-[0_12px_30px_rgba(94,43,255,0.12)] cursor-pointer"
+                  className="group relative rounded-[26px] overflow-hidden h-[272px] flex flex-col justify-end p-3 shadow-[0_12px_30px_rgba(94,43,255,0.12)] cursor-pointer border border-[#5E2BFF]/10"
                 >
                   <Link
                     href={card.href}
@@ -497,10 +497,10 @@ export default function HomePage() {
                   <img
                     src={card.bgImage}
                     alt={card.name}
-                    className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-108 transition-transform duration-500"
+                    className="absolute inset-0 w-full h-full object-cover object-[center_28%] group-hover:scale-105 transition-transform duration-500"
                   />
-                  {/* Subtle readability vignette */}
-                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1A1530]/45 via-transparent to-[#1A1530]/15" />
+                  {/* Light bottom gradient only for pill contrast */}
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#1A1530]/25 to-transparent" />
 
                   {/* Top Category Pill */}
                   <div className="relative z-10 mb-auto flex items-center justify-between">
@@ -759,10 +759,10 @@ export default function HomePage() {
             className="block rounded-2xl bg-white p-3 shadow-[0_8px_20px_rgba(26,21,48,0.14)] hover:scale-[1.02] transition-transform"
           >
             <div className="flex items-center gap-3">
-              <div className="w-12 h-12 rounded-xl bg-[#EFE8FF] overflow-hidden shrink-0 border border-[#5E2BFF]/10">
+              <div className="w-14 h-14 rounded-2xl bg-[#EFE8FF] overflow-hidden shrink-0 border border-[#5E2BFF]/15 shadow-xs">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/dropoff/bank-sampah.png"
+                  src="/images/dropoff/bank-sampah.jpg"
                   alt="Logo Bank Sampah & TPS3R"
                   className="w-full h-full object-cover"
                 />
@@ -783,10 +783,10 @@ export default function HomePage() {
             className="block rounded-2xl bg-white p-3 shadow-[0_8px_20px_rgba(26,21,48,0.14)] hover:scale-[1.02] transition-transform"
           >
             <div className="flex items-center gap-3">
-              <div className="w-12 h-12 rounded-xl bg-[#A7ED0C]/25 overflow-hidden shrink-0 border border-[#5E2BFF]/10">
+              <div className="w-14 h-14 rounded-2xl bg-[#A7ED0C]/25 overflow-hidden shrink-0 border border-[#5E2BFF]/15 shadow-xs">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/dropoff/dropbox-b3.png"
+                  src="/images/dropoff/dropbox-b3.jpg"
                   alt="Logo Dropbox Limbah B3"
                   className="w-full h-full object-cover"
                 />

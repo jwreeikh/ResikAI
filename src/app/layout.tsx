@@ -6,7 +6,7 @@ import MobileShell from "@/components/layout/MobileShell";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+  weight: ["200", "300", "400", "500", "600", "700", "800"],
   variable: "--font-jakarta",
   display: "swap",
 });
@@ -32,7 +32,22 @@ export default function RootLayout({
 }) {
   return (
     <html lang="id" className={plusJakartaSans.variable}>
-      <body className="font-sans antialiased bg-[#F3F2F8] text-[#1A1530]">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body
+        className={`${plusJakartaSans.className} antialiased bg-[#F3F2F8] text-[#1A1530]`}
+        style={{ fontFamily: '"Plus Jakarta Sans", var(--font-jakarta), sans-serif' }}
+      >
         <SmoothScrollProvider>
           <MobileShell>{children}</MobileShell>
         </SmoothScrollProvider>

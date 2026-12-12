@@ -28,9 +28,9 @@ const TYPE_FILTERS = ["Semua", "Bank Sampah", "TPS3R", "Dropbox B3"] as const;
 function getDropoffThumb(locationType: string) {
   const lower = locationType.toLowerCase();
   if (lower.includes("b3") || lower.includes("dropbox")) {
-    return "/images/dropoff/dropbox-b3.png";
+    return "/images/dropoff/dropbox-b3.jpg";
   }
-  return "/images/dropoff/bank-sampah.png";
+  return "/images/dropoff/bank-sampah.jpg";
 }
 
 function SolusiAlternatifContent() {
@@ -187,7 +187,7 @@ function SolusiAlternatifContent() {
             >
               <div className="space-y-3">
                 <div className="flex items-start gap-3">
-                  <div className="w-12 h-12 rounded-2xl bg-[#EFE8FF] overflow-hidden shrink-0 border border-[#5E2BFF]/10">
+                  <div className="w-14 h-14 rounded-2xl bg-[#EFE8FF] overflow-hidden shrink-0 border border-[#5E2BFF]/15 shadow-xs">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={getDropoffThumb(loc.locationType)}

@@ -1,7 +1,8 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap");
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", var(--font-jakarta), sans-serif;
   /* Image 2 ("Monsters University" / Creative Forge) Color Palette */
   --color-brand-purple: #5e2bff;
   --color-brand-purple-dark: #4718cc;
@@ -40,10 +41,26 @@ html.lenis body {
   overflow: hidden;
 }
 
+html,
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+span,
+a,
+button,
+input,
+textarea,
+select {
+  font-family: "Plus Jakarta Sans", var(--font-jakarta), sans-serif;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
   -webkit-tap-highlight-color: transparent;
 }
 
